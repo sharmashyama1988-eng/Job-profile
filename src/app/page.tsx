@@ -1,5 +1,4 @@
 import Bio from "@/components/job-profile/bio";
-import HeadshotEnhancer from "@/components/job-profile/headshot-enhancer";
 import Header from "@/components/job-profile/header";
 import Services from "@/components/job-profile/services";
 import Skills from "@/components/job-profile/skills";
@@ -17,7 +16,6 @@ export default function Home() {
             <Skills />
           </div>
           <div className="space-y-8">
-            <HeadshotEnhancer />
             <Services />
           </div>
         </main>
