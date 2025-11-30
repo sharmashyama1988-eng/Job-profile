@@ -1,4 +1,5 @@
 import Bio from "@/components/job-profile/bio";
+import ContactForm from "@/components/job-profile/contact-form";
 import Header from "@/components/job-profile/header";
 import Services from "@/components/job-profile/services";
 import Skills from "@/components/job-profile/skills";
@@ -17,6 +18,7 @@ export default function Home() {
           </div>
           <div className="space-y-8">
             <Services />
+            <ContactForm />
           </div>
         </main>
       </div>
